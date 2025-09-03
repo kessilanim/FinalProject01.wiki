@@ -142,15 +142,3 @@ _En caso de no contar con alguno de estos requisitos ver la sección "[Solución
 2. Las extensiones de Visual Studio Code no están instaladas [[Ir a "Visual Studio Marketplace: C/C++" ](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools]
 
 _Consultar la documentación de C++ y Visual Studio para mayor referencia [https://learn.microsoft.com/es-es/cpp/?view=msvc-170]. Microsoft._
-
-# 🐝 Licencia
-Este proyecto es con fines educativos. Se permite su uso y modificación siempre que se cite su origen. Ejemplos de cómo citar este documento:
-
-**Formato APA:**  
-De la Torre Fuentes, M. M. (2025). Proyecto Final de Compiladores 1. [https://github.com/kessilanim/FinalProject01]. GitHub.
-
-**Formato MLA:**  
-De la Torre Fuentes, Magda Melissa. Proyecto Final de Compiladores 1. GitHub, 2025, [https://github.com/kessilanim/FinalProject01]
-
-**Formato IEEE:**  
-M. M. De la Torre Fuentes, "Proyecto Final de Compiladores 1.", GitHub. 2025. [En línea]. Disponible: [https://github.com/kessilanim/FinalProject01]
