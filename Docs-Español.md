@@ -3,14 +3,14 @@ Este proyecto es una aplicación de consola en C++ que implementa un menú inter
 
 # 🐝 Estructura 
 
-## Archivos 
+## de Archivos del Proyecto
 - **main.cpp** - Archivo principal que contiene el menú y las funciones de los programas
 - **launch.json** - Configuración para depuración en VSC
 - **tasks.json** - Configuración para compilación en VSC
 - **c_cpp_properties.json** - Configuración del compilador e IntelliSense
 - **FinalProject.exe**
 
-## Código
+## de Código
 ```
 main.cpp
 ├── main()
@@ -25,6 +25,7 @@ main.cpp
 └── programa4()
     └── Cálculo de promedio
 ```
+_URL Pendiente de los archivos_
 
 # 🐝 Requisitos
 * Compilador **MinGW-w64** versión 13.2.0 o superior
