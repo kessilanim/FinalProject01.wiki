@@ -139,6 +139,6 @@ _En caso de no contar con alguno de estos requisitos ver la sección "[Solución
 # 🐝 Solución de Problemas Comunes
 1. El compilador no está instalado [URL pendiente]
 2. Visual Studio Code no está instalado [Ir a "Download Visual Studio Code"](https://code.visualstudio.com/download)
-2. Las extensiones de Visual Studio Code no están instaladas [[Ir a "Visual Studio Marketplace: C/C++" ](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools]
+2. Las extensiones de Visual Studio Code no están instaladas [Ir a "Visual Studio Marketplace: C/C++"](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools)
 
 _Consultar la documentación de C++ y Visual Studio para mayor referencia [https://learn.microsoft.com/es-es/cpp/?view=msvc-170]. Microsoft._
