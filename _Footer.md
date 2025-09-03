@@ -1,0 +1,4 @@
+🐝 **Licencia:** _Este proyecto es con fines educativos. Se permite su uso y modificación siempre que se cite su origen. Ejemplos de cómo citar este documento en diferentes formatos:_
+* Formato **APA**: _De la Torre Fuentes, M. M. (2025). Proyecto Final de Compiladores 1. [https://github.com/kessilanim/FinalProject01]. GitHub._
+* Formato **MLA**: _De la Torre Fuentes, Magda Melissa. Proyecto Final de Compiladores 1. GitHub, 2025, [https://github.com/kessilanim/FinalProject01]_
+* Formato **IEEE**: _M. M. De la Torre Fuentes, "Proyecto Final de Compiladores 1.", GitHub. 2025. [En línea]. Disponible: [https://github.com/kessilanim/FinalProject01]_
