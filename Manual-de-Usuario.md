@@ -1,5 +1,5 @@
-# 🐝 Descripción 
-Este proyecto es una aplicación de consola en C++ que implementa un menú interactivo con cuatro programas diferentes. El usuario puede seleccionar cualquiera de las opciones, ejecutar el programa correspondiente y volver al menú principal después de cada ejecución.
+# 🐝 Resumen
+Es una aplicación de consola en C++ que implementa un menú interactivo con cuatro programas diferentes. El usuario puede seleccionar cualquiera de las opciones, ejecutar el programa correspondiente, volver al menú principal después de cada ejecución y cerrar el programa.
 
 ## Funcionalidades
 1. **Programa 1: Calculadora**: Realiza operaciones aritméticas básicas con números complejos  
@@ -7,22 +7,26 @@ Este proyecto es una aplicación de consola en C++ que implementa un menú inter
 3. **Programa 3: Cálculo de Círculo**: Calcula área y perímetro de un círculo dado su radio  
 4. **Programa 4: Cálculo de Promedio**: Calcula el promedio de 5 calificaciones ingresadas
 
-# 🐝 Descarga 
-1. [Descargar el ejecutable del proyecto](https://drive.google.com/file/d/10E1si8lT_23OHfSfeolu2JZAo0XUSJPM/view?usp=sharing)
+## Descarga 
+1. [Descargar "Final.exe"](https://drive.google.com/file/d/10E1si8lT_23OHfSfeolu2JZAo0XUSJPM/view?usp=sharing)
 2. Ejecutar "Final.exe"
 
-# 🐝 Manual de Usuario
-
-## Flujo del Menú Principal
+# 🐝 Flujo del Menú Principal
 1. Al ejecutar el programa se muestra un menú con 5 opciones numeradas
 2. El usuario selecciona una opción ingresando el número correspondiente:
    - Opciones 1-4: Ejecutan programas específicos
    - Opción 5: Finaliza la aplicación
 3. Se ejecuta el programa o acción correspondiente a la selección
-4. Al finalizar cada programa, presiona Enter para volver al menú principal
-5. Repite los pasos 2-4 hasta seleccionar la opción 5 (Salir)
 
-## Flujo del Programa 1: Calculadora
+## Notas
+* Siempre presiona Enter después de ingresar cada valor
+* Sigue las instrucciones en pantalla para cada programa
+* Los valores deben ser numéricos cuando se soliciten números
+* Para salir completamente del programa, selecciona la opción 5 en el menú principal
+* Puedes ejecutar múltiples programas en una misma sesión sin cerrar la aplicación
+* Al finalizar cada programa, puedes presionar Enter para volver al menú principal.
+
+# 🐝 Flujo del Programa 1: Calculadora
 1. Al ejecutar el programa se muestra un menú con 5 opciones numeradas
 2. Selecciona la opción 1 en el menú principal
 3. Se muestra un submenú con 7 opciones de operaciones
@@ -39,7 +43,7 @@ Este proyecto es una aplicación de consola en C++ que implementa un menú inter
 7. Presiona Enter para volver al submenú
 8. Selecciona la opción 7 para regresar al menú principal
 
-## Flujo del Programa 2: Contador de Palabras
+# 🐝 Flujo del Programa 2: Contador de Palabras Recurrentes
 1. Al ejecutar el programa se muestra un menú con 5 opciones numeradas
 2. Selecciona la opción 2 en el menú principal
 3. Ingresa la primera frase:
@@ -55,7 +59,7 @@ Este proyecto es una aplicación de consola en C++ que implementa un menú inter
    - Indica cuántas veces aparece en la primera frase
 7. Presiona Enter para volver al menú principal
 
-## Flujo del Programa 3: Cálculo de Círculo
+# 🐝 Flujo del Programa 3: Cálculo de Círculo
 1. Al ejecutar el programa se muestra un menú con 5 opciones numeradas
 2. Selecciona la opción 3 en el menú principal
 3. Ingresa el valor del radio cuando se solicite
@@ -65,7 +69,7 @@ Este proyecto es una aplicación de consola en C++ que implementa un menú inter
 5. Visualiza ambos resultados en pantalla
 6. Presiona Enter para volver al menú principal
 
-## Flujo del Programa 4: Cálculo de Promedio
+# 🐝 Flujo del Programa 4: Cálculo de Promedio
 1. Al ejecutar el programa se muestra un menú con 5 opciones numeradas
 2. Selecciona la opción 4 en el menú principal
 3. Ingresa 5 calificaciones una por una:
@@ -77,9 +81,4 @@ Este proyecto es una aplicación de consola en C++ que implementa un menú inter
    - Indica si es APROBADO (≥6) o REPROBADO (<6)
 6. Presiona Enter para volver al menú principal
 
-## Notas Sobre Uso
-1. Siempre presiona Enter después de ingresar cada valor
-2. Sigue las instrucciones en pantalla para cada programa
-3. Los valores deben ser numéricos cuando se soliciten números
-4. Para salir completamente del programa, selecciona la opción 5 en el menú principal
-5. Puedes ejecutar múltiples programas en una misma sesión sin cerrar la aplicación
+# 🐝 Notas Sobre Uso
