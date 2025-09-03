@@ -1,63 +1,15 @@
 # 🐝 Descripción 
 Este proyecto es una aplicación de consola en C++ que implementa un menú interactivo con cuatro programas diferentes. El usuario puede seleccionar cualquiera de las opciones, ejecutar el programa correspondiente y volver al menú principal después de cada ejecución.
 
-# 🐝 Estructura 
-
-## de Archivos del Proyecto
-- **main.cpp** - Archivo principal que contiene el menú y las funciones de los programas
-- **launch.json** - Configuración para depuración en VSC
-- **tasks.json** - Configuración para compilación en VSC
-- **c_cpp_properties.json** - Configuración del compilador e IntelliSense
-- **FinalProject.exe**
-
-## de Código
-```
-main.cpp
-├── main()
-│   ├── Menú principal con switch
-│   └── Bucle do-while para navegación
-├── programa1()
-│   └── Operaciones con números complejos
-├── programa2()
-│   └── Contador de palabras
-├── programa3()
-│   └── Cálculo de círculo
-└── programa4()
-    └── Cálculo de promedio
-```
-_URL Pendiente de los archivos_
-
-# 🐝 Requisitos
-* Compilador **MinGW-w64** versión 13.2.0 o superior
-* Visual Studio Code versión 1.103.2 o superior con la extensión C/C++ (Microsoft) instalada
-
-_En caso de no contar con alguno de estos requisitos ver la sección "[Solución de Problemas Comunes](https://github.com/kessilanim/FinalProject01/wiki/_new#soluci%C3%B3n-de-problemas-comunes)"_ 
-
-# 🐝 Funcionalidades
-
+## Funcionalidades
 1. **Programa 1: Calculadora**: Realiza operaciones aritméticas básicas con números complejos  
 2. **Programa 2: Contador de Palabras Recurrentes**: Cuenta la frecuencia de las palabras dentro de una frase
 3. **Programa 3: Cálculo de Círculo**: Calcula área y perímetro de un círculo dado su radio  
 4. **Programa 4: Cálculo de Promedio**: Calcula el promedio de 5 calificaciones ingresadas
 
-# 🐝 Compilación y Ejecución
-
-## Desde Visual Studio Code
-1. Abrir el archivo main.cpp
-2. **Compilar:** Ctrl+Shift+B
-3. **Ejecutar:** F5 (modo depuración) o Ctrl+F5 (ejecución normal)
-
-## Desde Línea de Comandos
-
-1. **Compilar:**
-`g++ -o Final main.cpp`
-
-2. **Ejecutar:**
-`./Final.exe`
-
-## Desde el sistema operativo
-1. Compilar con cualquiera de las dos opciones anteriores.
-2. Dar doble click en el archivo ejecutable (.exe) generado en la carpeta del proyecto (si se compiló desde Línea de Comandos, debería llamarse "Final.exe")
+# 🐝 Descarga 
+1. [Descargar el ejecutable del proyecto](https://drive.google.com/file/d/10E1si8lT_23OHfSfeolu2JZAo0XUSJPM/view?usp=sharing)
+2. Ejecutar "Final.exe"
 
 # 🐝 Manual de Usuario
 
@@ -131,14 +83,3 @@ _En caso de no contar con alguno de estos requisitos ver la sección "[Solución
 3. Los valores deben ser numéricos cuando se soliciten números
 4. Para salir completamente del programa, selecciona la opción 5 en el menú principal
 5. Puedes ejecutar múltiples programas en una misma sesión sin cerrar la aplicación
-
-# 🐝 Posibles Mejoras 
-1. Interfaz gráfica utilizando Qt o otra biblioteca
-2. Persistencia de datos para guardar resultados entre ejecuciones
-
-# 🐝 Solución de Problemas Comunes
-1. El compilador no está instalado [URL pendiente]
-2. Visual Studio Code no está instalado [Ir a "Download Visual Studio Code"](https://code.visualstudio.com/download)
-2. Las extensiones de Visual Studio Code no están instaladas [Ir a "Visual Studio Marketplace: C/C++"](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools)
-
-_Consultar la documentación de C++ y Visual Studio para mayor referencia [https://learn.microsoft.com/es-es/cpp/?view=msvc-170]. Microsoft._
